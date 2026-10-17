@@ -1,0 +1,103 @@
+{
+  "name": "LeleRepo",
+  "localizedSubtitles": {
+    "en": "LeleRepo - Useful apps and tools.",
+    "it": "LeleRepo - App e strumenti utili."
+  },
+  "iconURL": "https://i.imgur.com/rluVji9.png",
+  "headerURL": "https://i.imgur.com/Vp8kuEb.jpeg",
+  "website": "https://github.com/DelfiGamer11/lelerepo",
+  "tintColor": "#F9493D",
+  "apps": [
+    {
+      "name": "Stream Deck ++",
+      "bundleIdentifier": "com.lelerepo.streamdeckpp",
+      "developerName": "Elgato",
+      "localizedDescription": "CONTROL APPS AND TOOLS WITH A VIRTUAL KEY PRESS \n\nStream Deck Mobile is a full-fledged recreation of our iconic Stream Deck keypad. Now with an all-new design, more freedom to customize, and powerful features exclusive to iPhone and iPad.  \n\nWORKS WITH WHAT YOU LOVE \n\nStream Deck Mobile puts your setup at your fingertips, so you can control apps and tools without touching your mouse or keyboard. Perfect for content creation, productivity, video calls, conversations, lighting, audio, music, social media, and much more.  \n \nALL THE BEST OF STREAM DECK \n\nProfiles: Create specialized keypads, each with their own role \nPlugins: Get more actions to control your favorite apps and tools \nIcons: Personalize your keys with colorful images and animations \nMulti actions: String together a series of actions — all triggered by a single key \nFolders: Organize and group your actions for easy access \nPages: Store even more actions on up to 10 additional pages \n\n-------------------------- \n\nSTAY FREE \n\nGet 6 keys and unlimited actions — forever.  \n\nOR GO PRO \n\nGet up to 64 keys — that’s double the number of our largest device, Stream Deck XL. \nPersonalize your background — choose from our faceplate library or upload your own. \nCustomize your layout — 5X3 or 8X8 keys? One big button? Your keypad, your choice. \n\nGETTING STARTED IS EASY \n\nOpen Stream Deck on your computer, then connect wirelessly from your mobile device. \nDon't have the desktop app yet? Get it free for macOS or Windows. \n\n-------------------------- \n\nSTREAM DECK ON IPHONE AND IPAD \n\n\"Hey Siri\" \nHands tied? Across the room? Create custom voice commands and control your setup with a quick shoutout. \nGo dark or light \nSwap modes on the fly — or automatically. Some faceplates even change their look based on your appearance! \nMultitasking magic \nWith iPad multitasking, use Stream Deck Mobile alongside your favorite apps or websites. You can even run two Stream Deck Mobile keypads at the same time! \nPower in numbers \nPair Stream Deck Mobile with multiple computers or run Stream Deck Mobile on multiple devices — simultaneously. \n\n-------------------------- \n\nSO MUCH TO PERSONALIZE \n\nDiscover community plugins, profiles, and icons you’ll love — then install them instantly. \n\nPLUGINS GALORE \n\nOBS Studio, Streamlabs, Twitch, YouTube, Twitter, Discord, Spotify, VoiceMod, Philips Hue, Zoom, Teams, PowerPoint, and lots more. Thanks to Stream Deck SDK, new plugins keep coming. Stream Deck Mobile keeps getting better. And with everyone in on the action, anything is possible.  \n\n-------------------------- \n\nINSTANTLY YOURS \n\nAccessing the legendary power of Stream Deck has never been easier. Go on, get started now with the device you already have! \n\u0003",
+      "localizedDescriptions": {
+        "en": "CONTROL APPS AND TOOLS WITH A VIRTUAL KEY PRESS \n\nStream Deck Mobile is a full-fledged recreation of our iconic Stream Deck keypad. Now with an all-new design, more freedom to customize, and powerful features exclusive to iPhone and iPad.  \n\nWORKS WITH WHAT YOU LOVE \n\nStream Deck Mobile puts your setup at your fingertips, so you can control apps and tools without touching your mouse or keyboard. Perfect for content creation, productivity, video calls, conversations, lighting, audio, music, social media, and much more.  \n \nALL THE BEST OF STREAM DECK \n\nProfiles: Create specialized keypads, each with their own role \nPlugins: Get more actions to control your favorite apps and tools \nIcons: Personalize your keys with colorful images and animations \nMulti actions: String together a series of actions — all triggered by a single key \nFolders: Organize and group your actions for easy access \nPages: Store even more actions on up to 10 additional pages \n\n-------------------------- \n\nSTAY FREE \n\nGet 6 keys and unlimited actions — forever.  \n\nOR GO PRO \n\nGet up to 64 keys — that’s double the number of our largest device, Stream Deck XL. \nPersonalize your background — choose from our faceplate library or upload your own. \nCustomize your layout — 5X3 or 8X8 keys? One big button? Your keypad, your choice. \n\nGETTING STARTED IS EASY \n\nOpen Stream Deck on your computer, then connect wirelessly from your mobile device. \nDon't have the desktop app yet? Get it free for macOS or Windows. \n\n-------------------------- \n\nSTREAM DECK ON IPHONE AND IPAD \n\n\"Hey Siri\" \nHands tied? Across the room? Create custom voice commands and control your setup with a quick shoutout. \nGo dark or light \nSwap modes on the fly — or automatically. Some faceplates even change their look based on your appearance! \nMultitasking magic \nWith iPad multitasking, use Stream Deck Mobile alongside your favorite apps or websites. You can even run two Stream Deck Mobile keypads at the same time! \nPower in numbers \nPair Stream Deck Mobile with multiple computers or run Stream Deck Mobile on multiple devices — simultaneously. \n\n-------------------------- \n\nSO MUCH TO PERSONALIZE \n\nDiscover community plugins, profiles, and icons you’ll love — then install them instantly. \n\nPLUGINS GALORE \n\nOBS Studio, Streamlabs, Twitch, YouTube, Twitter, Discord, Spotify, VoiceMod, Philips Hue, Zoom, Teams, PowerPoint, and lots more. Thanks to Stream Deck SDK, new plugins keep coming. Stream Deck Mobile keeps getting better. And with everyone in on the action, anything is possible.  \n\n-------------------------- \n\nINSTANTLY YOURS \n\nAccessing the legendary power of Stream Deck has never been easier. Go on, get started now with the device you already have! \n\u0003"
+      },
+      "iconURL": "https://i.imgur.com/mPyQiad.png",
+      "tintColor": "#863DFE",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.2.0",
+          "buildVersion": "91",
+          "date": "2026-10-03T23:05:06Z",
+          "downloadURL": "https://github.com/leleeeee11/streamdeckplusplus/releases/download/2.2.0/Stream.Deck_2.2.0.ipa",
+          "size": 182471405,
+          "minOSVersion": "15.0",
+          "localizedDescription": "CONTROL APPS AND TOOLS WITH A VIRTUAL KEY PRESS \n\nStream Deck Mobile is a full-fledged recreation of our iconic Stream Deck keypad. Now with an all-new design, more freedom to customize, and powerful features exclusive to iPhone and iPad.  \n\nWORKS WITH WHAT YOU LOVE \n\nStream Deck Mobile puts your setup at your fingertips, so you can control apps and tools without touching your mouse or keyboard. Perfect for content creation, productivity, video calls, conversations, lighting, audio, music, social media, and much more.  \n \nALL THE BEST OF STREAM DECK \n\nProfiles: Create specialized keypads, each with their own role \nPlugins: Get more actions to control your favorite apps and tools \nIcons: Personalize your keys with colorful images and animations \nMulti actions: String together a series of actions — all triggered by a single key \nFolders: Organize and group your actions for easy access \nPages: Store even more actions on up to 10 additional pages \n\n-------------------------- \n\nSTAY FREE \n\nGet 6 keys and unlimited actions — forever.  \n\nOR GO PRO \n\nGet up to 64 keys — that’s double the number of our largest device, Stream Deck XL. \nPersonalize your background — choose from our faceplate library or upload your own. \nCustomize your layout — 5X3 or 8X8 keys? One big button? Your keypad, your choice. \n\nGETTING STARTED IS EASY \n\nOpen Stream Deck on your computer, then connect wirelessly from your mobile device. \nDon't have the desktop app yet? Get it free for macOS or Windows. \n\n-------------------------- \n\nSTREAM DECK ON IPHONE AND IPAD \n\n\"Hey Siri\" \nHands tied? Across the room? Create custom voice commands and control your setup with a quick shoutout. \nGo dark or light \nSwap modes on the fly — or automatically. Some faceplates even change their look based on your appearance! \nMultitasking magic \nWith iPad multitasking, use Stream Deck Mobile alongside your favorite apps or websites. You can even run two Stream Deck Mobile keypads at the same time! \nPower in numbers \nPair Stream Deck Mobile with multiple computers or run Stream Deck Mobile on multiple devices — simultaneously. \n\n-------------------------- \n\nSO MUCH TO PERSONALIZE \n\nDiscover community plugins, profiles, and icons you’ll love — then install them instantly. \n\nPLUGINS GALORE \n\nOBS Studio, Streamlabs, Twitch, YouTube, Twitter, Discord, Spotify, VoiceMod, Philips Hue, Zoom, Teams, PowerPoint, and lots more. Thanks to Stream Deck SDK, new plugins keep coming. Stream Deck Mobile keeps getting better. And with everyone in on the action, anything is possible.  \n\n-------------------------- \n\nINSTANTLY YOURS \n\nAccessing the legendary power of Stream Deck has never been easier. Go on, get started now with the device you already have! \n\u0003",
+          "localizedDescriptions": {
+            "en": "CONTROL APPS AND TOOLS WITH A VIRTUAL KEY PRESS \n\nStream Deck Mobile is a full-fledged recreation of our iconic Stream Deck keypad. Now with an all-new design, more freedom to customize, and powerful features exclusive to iPhone and iPad.  \n\nWORKS WITH WHAT YOU LOVE \n\nStream Deck Mobile puts your setup at your fingertips, so you can control apps and tools without touching your mouse or keyboard. Perfect for content creation, productivity, video calls, conversations, lighting, audio, music, social media, and much more.  \n \nALL THE BEST OF STREAM DECK \n\nProfiles: Create specialized keypads, each with their own role \nPlugins: Get more actions to control your favorite apps and tools \nIcons: Personalize your keys with colorful images and animations \nMulti actions: String together a series of actions — all triggered by a single key \nFolders: Organize and group your actions for easy access \nPages: Store even more actions on up to 10 additional pages \n\n-------------------------- \n\nSTAY FREE \n\nGet 6 keys and unlimited actions — forever.  \n\nOR GO PRO \n\nGet up to 64 keys — that’s double the number of our largest device, Stream Deck XL. \nPersonalize your background — choose from our faceplate library or upload your own. \nCustomize your layout — 5X3 or 8X8 keys? One big button? Your keypad, your choice. \n\nGETTING STARTED IS EASY \n\nOpen Stream Deck on your computer, then connect wirelessly from your mobile device. \nDon't have the desktop app yet? Get it free for macOS or Windows. \n\n-------------------------- \n\nSTREAM DECK ON IPHONE AND IPAD \n\n\"Hey Siri\" \nHands tied? Across the room? Create custom voice commands and control your setup with a quick shoutout. \nGo dark or light \nSwap modes on the fly — or automatically. Some faceplates even change their look based on your appearance! \nMultitasking magic \nWith iPad multitasking, use Stream Deck Mobile alongside your favorite apps or websites. You can even run two Stream Deck Mobile keypads at the same time! \nPower in numbers \nPair Stream Deck Mobile with multiple computers or run Stream Deck Mobile on multiple devices — simultaneously. \n\n-------------------------- \n\nSO MUCH TO PERSONALIZE \n\nDiscover community plugins, profiles, and icons you’ll love — then install them instantly. \n\nPLUGINS GALORE \n\nOBS Studio, Streamlabs, Twitch, YouTube, Twitter, Discord, Spotify, VoiceMod, Philips Hue, Zoom, Teams, PowerPoint, and lots more. Thanks to Stream Deck SDK, new plugins keep coming. Stream Deck Mobile keeps getting better. And with everyone in on the action, anything is possible.  \n\n-------------------------- \n\nINSTANTLY YOURS \n\nAccessing the legendary power of Stream Deck has never been easier. Go on, get started now with the device you already have! \n\u0003"
+          }
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Camera access is required to scan the QR code and pair your computer",
+          "NSLocalNetworkUsageDescription": "This allows you to use an iPhone or iPad on your network as a wireless Stream Deck device",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "Location access is requested to enhance certain features and provide personalized content based on your vicinity.",
+          "NSLocationWhenInUseUsageDescription": "Location access is requested to enhance certain features and provide personalized content based on your vicinity."
+        }
+      }
+    },
+    {
+      "name": "Chroma",
+      "bundleIdentifier": "com.spotify.client",
+      "developerName": "Spotify",
+      "subtitle": "Music, your way",
+      "localizedSubtitles": {
+        "it": "Ascolta a modo tuo"
+      },
+      "localizedDescription": "Chroma redesigns your music app in Liquid Glass and adds tools that weren’t there before.\n\n- Word-by-word lyrics with translations and Genius annotations\n- Sing mode: turn the original vocals down and sing along\n- Animated covers in the player and on the lock screen\n- Live Activity with controls, queue or timer, also in the Dynamic Island\n- Speed, pitch, EQ and audio effects\n- Customizable tabs, fonts and colors\n\nUnofficial modification, not affiliated with Spotify AB. Spotify is a trademark of its respective owners.",
+      "localizedDescriptions": {
+        "it": "Chroma ridisegna la tua app musicale in stile Liquid Glass e aggiunge strumenti che prima non c’erano.\n\n- Testi parola per parola, con traduzioni e annotazioni Genius\n- Modalità Sing: abbassa la voce originale e canta sopra la canzone\n- Copertine animate nel player e sulla schermata di blocco\n- Live Activity con controlli, coda o timer, anche nella Dynamic Island\n- Velocità, tonalità, equalizzatore ed effetti audio\n- Tab, font e colori personalizzabili\n\nModifica non ufficiale, non affiliata a Spotify AB. Spotify è un marchio dei rispettivi proprietari."
+      },
+      "iconURL": "https://raw.githubusercontent.com/leleeeee11/lelerepo/refs/heads/main/icon.png",
+      "tintColor": "#6D74CF",
+      "category": "entertainment",
+      "screenshots": [
+        "https://github.com/leleeeee11/lelerepo/releases/download/CPW9.1.78/album.webp",
+        "https://github.com/leleeeee11/lelerepo/releases/download/CPW9.1.78/player@2x.webp",
+        "https://github.com/leleeeee11/lelerepo/releases/download/CPW9.1.78/sing.webp",
+        "https://github.com/leleeeee11/lelerepo/releases/download/CPW9.1.78/lock-screen-lyrics.webp",
+        "https://github.com/leleeeee11/lelerepo/releases/download/CPW9.1.78/tab-bar.webp",
+        "https://github.com/leleeeee11/lelerepo/releases/download/CPW9.1.78/font.webp"
+      ],
+      "versions": [
+        {
+          "version": "9.1.78",
+          "buildVersion": "917802214",
+          "date": "2026-10-17T11:12:07Z",
+          "downloadURL": "https://github.com/leleeeee11/lelerepo/releases/download/CPW9.1.78/ChromaPW_9.1.78.ipa",
+          "size": 130641363,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSAppleMusicUsageDescription": "This will let you play your imported music on Spotify.",
+          "NSBluetoothAlwaysUsageDescription": "This lets you unlock new ways of interacting with other devices compatible with Spotify via Bluetooth.",
+          "NSCalendarsUsageDescription": "This lets Spotify view and add events to your calendar.",
+          "NSCalendarsWriteOnlyAccessUsageDescription": "This lets Spotify add events to your calendar.",
+          "NSCameraUsageDescription": "This lets you use your camera to scan or upload images.",
+          "NSContactsUsageDescription": "This lets Spotify access calendars you may have shared with your contacts.",
+          "NSFaceIDUsageDescription": "This lets you set access restrictions using Face ID.",
+          "NSHealthShareUsageDescription": "Spotify will use HealthKit data to provide personalised audio recommendations for your workouts.",
+          "NSHealthUpdateUsageDescription": "Spotify will use HealthKit data to provide personalised audio recommendations for your workouts.",
+          "NSLocalNetworkUsageDescription": "This lets you listen on different devices. Spotify will also get access to local audio files.",
+          "NSLocationWhenInUseUsageDescription": "Your location is used to improve your recommendations and experience on Spotify.",
+          "NSMicrophoneUsageDescription": "This lets you control Spotify using your voice.",
+          "NSMotionUsageDescription": "We will use this to understand which audio motivates you most.",
+          "NSPhotoLibraryAddUsageDescription": "This lets you save images to your Photo Library.",
+          "NSPhotoLibraryUsageDescription": "This lets you select images from your Photo Library.",
+          "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads or content to you."
+        }
+      }
+    }
+  ]
+}
