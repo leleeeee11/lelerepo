@@ -69,6 +69,14 @@
       ],
       "versions": [
         {
+          "version": "9.1.90",
+          "buildVersion": "919002269",
+          "date": "2026-10-17T12:00:35Z",
+          "downloadURL": "https://github.com/leleeeee11/lelerepo/releases/download/CPW9.1.90/ChromaPW_9.1.90.ipa",
+          "size": 134877540,
+          "minOSVersion": "16.1"
+        },
+        {
           "version": "9.1.78",
           "buildVersion": "917802214",
           "date": "2026-10-17T11:12:07Z",
