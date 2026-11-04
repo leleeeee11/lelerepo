@@ -56,8 +56,8 @@
       "localizedDescriptions": {
         "it": "Chroma ridisegna la tua app musicale in stile Liquid Glass e aggiunge strumenti che prima non c’erano.\n\n- Testi parola per parola, con traduzioni e annotazioni Genius\n- Modalità Sing: abbassa la voce originale e canta sopra la canzone\n- Copertine animate nel player e sulla schermata di blocco\n- Live Activity con controlli, coda o timer, anche nella Dynamic Island\n- Velocità, tonalità, equalizzatore ed effetti audio\n- Tab, font e colori personalizzabili\n\nModifica non ufficiale, non affiliata a Spotify AB. Spotify è un marchio dei rispettivi proprietari."
       },
-      "iconURL": "https://raw.githubusercontent.com/leleeeee11/lelerepo/refs/heads/main/icon.png",
-      "tintColor": "#6D74CF",
+      "iconURL": "https://github.com/leleeeee11/lelerepo/releases/download/CPW9.1.78/icon.png",
+      "tintColor": "#0B0B37",
       "category": "entertainment",
       "screenshots": [
         "https://github.com/leleeeee11/lelerepo/releases/download/CPW9.1.78/album.webp",
@@ -68,14 +68,6 @@
         "https://github.com/leleeeee11/lelerepo/releases/download/CPW9.1.78/font.webp"
       ],
       "versions": [
-        {
-          "version": "9.1.90",
-          "buildVersion": "919002269",
-          "date": "2026-10-17T12:00:35Z",
-          "downloadURL": "https://github.com/leleeeee11/lelerepo/releases/download/CPW9.1.90/ChromaPW_9.1.90.ipa",
-          "size": 134877540,
-          "minOSVersion": "16.1"
-        },
         {
           "version": "9.1.78",
           "buildVersion": "917802214",
@@ -104,6 +96,44 @@
           "NSPhotoLibraryAddUsageDescription": "This lets you save images to your Photo Library.",
           "NSPhotoLibraryUsageDescription": "This lets you select images from your Photo Library.",
           "NSUserTrackingUsageDescription": "Your data will be used to deliver personalized ads or content to you."
+        }
+      }
+    },
+    {
+      "name": "Hevy Pro",
+      "bundleIdentifier": "com.hevyapp.hevy",
+      "developerName": "Hevy Studios",
+      "localizedDescription": "Free, with no ads. Log every set, follow any program, and train with 15M+ lifters. New: Hevy Trainer builds a program around you.\n\nThe workout tracker featured by Apple and trusted by 15M+ lifters. Rated 4.9 on the App Store. 112M+ workouts logged in 2025 alone.\n\nLog every set, follow any program or split, and track your lifts and volume. Learn how to do any exercise with high-quality videos and step-by-step instructions. Free, with no ads.\n\nTrain alongside millions of lifters, follow friends and family, compare your stats, and share your progress in their feed.\n\nNo program? No problem. Whether you're new and overwhelmed or a gym veteran, browse Hevy's large, free library for a full split or individual workouts.\n\nAnd now, Hevy Trainer gives you the coaching you need, available with Hevy Pro. It builds a program tailored to your experience, goal, available equipment, and preferences. Trainer tracks your progress and consistency, and guides you through each workout with tips and progressive overload. (Even if you only have dumbbells and a workout mat.)\n\nWHY HEVY?\n• Log weights, reps, duration, and RPE in seconds without breaking the flow of your sets.\n• See last session's weights and reps for every exercise, right where you need them. No guessing, no scrolling back through history.\n• Log supersets, drop sets, warm-ups, and failure sets alongside your regular sets.\n• Stay on track with automatic rest timers between sets.\n• Monitor your strength progression and PRs with graphs for every exercise.\n• Add progress photos, body weight, and measurements to see how your training is paying off.\n• Follow friends and athletes from around the world, see their workouts in your feed, and compare your lifts.\n• Stay consistent with monthly, yearly, and multi-year calendars and streak tracking.\n• Work out offline. Your data syncs across all your devices.\n• Automatically sync your workouts to Strava for hybrid training.\n\nAPPLE WATCH\n• Log sets, start rest timers, and finish your workout without touching your phone.\n• Monitor your heart rate during your workout.\n• Add Hevy complications to your watch face.\n• Workouts save automatically when your watch reconnects to your phone.\n\nHevy uses HealthKit and CareKit to export your workouts to the Health app. You can turn this on in Settings.\n\nWHAT OTHERS ARE SAYING\n\"Hevy blends workout tracking with social motivation, making it a top pick if you thrive on accountability and community support.\" Men's Journal\n\"By far my favorite workout tracking app.\" The Morning Show Podcast\n\"I've experimented with enough strength training apps that I know which ones are out there, and I definitely have a favorite: It's Hevy.\" Beth Skwarecki, senior health editor, Lifehacker\n\nWhether you work out at home or at the gym, want to build muscle or lose fat, train twice a week or every day, Hevy is the last workout tracker you'll ever need. Give it a try.\n\nHEVY PRO\n• Hevy Trainer: a program and ongoing guidance based on your experience, goal, available equipment, and preferences.\n• Unlimited routines and custom exercises.\n• Your complete training history.\n\nIf you choose to purchase Hevy Pro, payment will be charged to your Apple account, and your account will be charged for renewal within 24 hours before the end of the current period. You can manage your subscription and turn off automatic renewal at any time in your Apple account settings. You have the right to withdraw from your initial subscription within 14 days of starting it. If you don't purchase Hevy Pro, you can keep using Hevy for free.\n\nTerms & Conditions: https://www.hevyapp.com/app-terms-conditions/\nPrivacy Policy: https://www.hevyapp.com/privacy-policy/",
+      "iconURL": "https://i.imgur.com/u4cTkj4.png",
+      "tintColor": "#555555",
+      "versions": [
+        {
+          "version": "3.2.4",
+          "buildVersion": "3403347",
+          "date": "2026-11-04T16:44:59Z",
+          "downloadURL": "https://github.com/leleeeee11/lelerepo/releases/download/HP3.2.4/Hevy_Pro_324.ipa",
+          "size": 151600184,
+          "minOSVersion": "15.1"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSAppleMusicUsageDescription": "We should never ask for this",
+          "NSBluetoothAlwaysUsageDescription": "We should never ask for this",
+          "NSBluetoothPeripheralUsageDescription": "We should never ask for this",
+          "NSCalendarsUsageDescription": "We should never ask for this",
+          "NSCameraUsageDescription": "We need to access your camera to take a profile picture",
+          "NSContactsUsageDescription": "We need to access your contacts to show you users that you might know",
+          "NSHealthShareUsageDescription": "We need this to show your heart rate and active calories data in the Hevy App during your workout",
+          "NSHealthUpdateUsageDescription": "We need this to share your Hevy workout data with HealthKit",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "We should never ask for this",
+          "NSLocationAlwaysUsageDescription": "We should never ask for this",
+          "NSLocationWhenInUseUsageDescription": "Hevy uses your location to find gyms near you",
+          "NSMotionUsageDescription": "We should never ask for this",
+          "NSPhotoLibraryAddUsageDescription": "We need write access to your photo library to save images to it",
+          "NSPhotoLibraryUsageDescription": "We need to access your photos for adding workout, body measurement, and profile photos",
+          "NSSpeechRecognitionUsageDescription": "We should never ask for this"
         }
       }
     }
